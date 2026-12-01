@@ -1,4 +1,6 @@
+require('dotenv').config();
 const express = require('express');
+const sql = require('mssql');
 const app = express();
 
 
@@ -17,6 +19,7 @@ app.get('/categories', (req, res) => {
 app.get('/about', (req, res) => {
   res.send('Hello, I am Karyn. A BED student in NP.');
 });
+
 
 
 app.listen(3000, () => {
